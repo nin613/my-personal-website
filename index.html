@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NINNA MAE LLAGAS - Interactive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    
+    <header class="header">
+        <div class="container">
+            <a href="#home" class="logo">NINNA's WEB</a>
+            <nav class="navbar">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="toggle-mode">
+                <button id="theme-toggle" aria-label="Toggle theme mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <section id="home" class="section home">
+            <div class="container hero-content">
+                <div class="text-content">
+                    <h1>Hi, I'm NINNA MAE LLAGAS</h1>
+                    <p class="tagline">"The journey of thousands miles begins with a single line of code"</p>
+                    <div class="buttons">
+                        <a href="#contact" class="btn btn-primary">Contact me</a>
+                        <a href="https://www.facebook.com/" target="_blank" aria-label="facebook" class="social-icon"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="image-placeholder profile-placeholder">
+                    <img src="received_325516853776315.jpeg" alt="Ninna Mae Profile Picture">
+                </div>
+            </div>
+        </section>
+        
+        <section id="about" class="section about">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <div class="text-content">
+                        <p>Hi, I'm Niñña Mae D. Llagas, 19 years old. I love to write poems; it's a fun way for me to express myself. </p>
+                        <p>I also really enjoy watching movies of all sorts, from funny comedies to exciting adventures. Reading is another big hobby of mine; I like getting lost in good stories, especially with interesting characters and plots.</p>
+                    </div>
+                    <div class="image-placeholder about-image">
+                        <img src="pexels-photo-210661.jpeg" alt="About Me supplemental image">
+                    </div>
+                </div>
+                
+                <div class="tech-icons">
+                    <div class="icon-box"> <i class="fa-solid fa-book"></i><span>Reading</span> </div>
+                    <div class="icon-box"> <i class="fa-solid fa-pen"></i><span>Poetry</span> </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="skills" class="section skills">
+            <div class="container">
+                <h2>Skills</h2>
+                <p class="skills-description">My skills: Leadership, Adaptability, Time Management.</p>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <i class="fa-solid fa-trophy"></i>
+                        <h3>Leadership</h3> 
+                        <p>Leadership is the ability to guide and motivate others to achieve a goal. As I experienced being a leader, I learned that it's not just about giving orders, but also about listening and empowering others... Leadership is a skill developed over time with practice, patience, and dedication. By developing leadership skills, you can become a more effective and inspiring leader.</p>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fa-solid fa-universal-access"></i>
+                        <h3>Adaptability</h3> 
+                        <p>Adaptability is being able to adjust to new situations and challenges. As I learned to be more adaptable, it helped me stay flexible and responsive to change. I became more resilient in the face of obstacles... Being adaptable means being able to pivot when circumstances change. It involves being proactive and finding solutions to problems.</p>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fa-solid fa-clock"></i>
+                        <h3>Time Management</h3>
+                        <p>Time management is the ability to plan and control how you spend your time. Managing my time effectively helped me prioritize tasks, meet deadlines, and achieve my goals with less stress... Good time management involves setting clear goals and priorities, avoiding distractions, and staying focused on what's important.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="projects" class="section projects">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile</button>
+                    <button class="filter-btn" data-filter="react">React</button>
+                </div>
+                
+                <div class="project-grid">
+                    <div class="project-item all web video"> 
+                        <div class="project-image-lg">
+                            <iframe 
+                                src="https://www.youtube.com/embed/ljl-ETXlcMA?si=6sCD1Zzr7y38ZvbS"
+                                title="YouTube video player" 
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <h3>Video Project 1: HTML5</h3>                  
+                     <p>A complete video tutorial series covering HTML5 Semantic Elements and Form Structure. Designed for beginners.</p>
+                        <a href="https://www.youtube.com/watch?v=ljl-ETXlcMA" class="learn-more" target="_blank">Watch on YouTube <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="project-item all design mobile video">
+                        <div class="project-image-sm">
+                            <iframe 
+                                src="https://www.youtube.com/embed/FzXWsGyq_pg?si=bkKqxTuZXH8hZu0E"
+                                title="YouTube video player" 
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <h3>Video Project 2: FLEXBOX</h3>
+                        <p>A tutorial on how to use CSS Grid and Flexbox to create responsive layouts that work on desktop and mobile view.</p>
+                        <a href="https://www.youtube.com/watch?v=FzXWsGyq_pg" class="learn-more" target="_blank">View Guide <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="project-item all react web video">
+                        <div class="project-image-sm">
+                            <iframe 
+                                src="https://www.youtube.com/embed/it1rTvBcfRg?si=q0msiCVnhMYGNRsu"
+                                title="YouTube video player" 
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <h3>Video Project 3: REACT HOOKS</h3>
+                        <p>Video lesson about using React Hooks.</p>
+                        <a href="https://www.youtube.com/watch?v=it1rTvBcfRg" class="learn-more" target="_blank">View on GitHub <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2>Contact Me</h2>
+                <div class="contact-content">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                            <span class="error-message" id="name-error"></span> 
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                            <span class="error-message" id="email-error"></span> 
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Enter the subject" required>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                    </form>
+                    
+                    <div class="contact-info">
+                        <h3>Contact Details</h3>
+                        <p>Feel free to reach out to me through any of these channels.</p>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i> <span>ninnamaellagas@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i> <span>09317314019</span>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" aria-label="facebook"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 LLAGAS NINNA MAE. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

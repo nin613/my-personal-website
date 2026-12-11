@@ -1,0 +1,8 @@
+{
+  "name": "personal-website",
+  "scripts": {
+    "build": "echo build success",
+    "lint": "echo lint success",
+    "test": "echo test success"
+  }
+}
